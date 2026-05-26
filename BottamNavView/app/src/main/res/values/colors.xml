@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#022881</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+
+    <color name="bottomcolor">#0434D5</color>
+    <color name="home">#EC1E1E</color>
+    <color name="music">#1EEC4E</color>
+    <color name="cart">#FF1EECD7</color>
+</resources>

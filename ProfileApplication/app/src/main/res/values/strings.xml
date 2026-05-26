@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Profile Application</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="title">Joker Squad</string>
+    <string name="description">Joker Squad is a squad in PUBG Mobile game.We do live streaming.
+        Subscribe to Joker Squad</string>
+
+    <string name="projecttitle">Joker Squad PUBGMobile</string>
+
+    <string name="projectdescription">Here we play PUBGMobile game you can also join us by subscribing to our cannel.If you are interested in playing game with us you can join to our Squad</string>
+
+</resources>
